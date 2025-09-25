@@ -7,6 +7,9 @@ export default defineConfig({
 	plugins: [tailwindcss(), sveltekit(), devtoolsJson()],
 	test: {
 		expect: { requireAssertions: true },
+		deps: {
+			inline: [/bits-ui/] 
+		},
 		projects: [
 			{
 				extends: './vite.config.ts',
